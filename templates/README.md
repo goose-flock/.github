@@ -61,7 +61,7 @@ SPDX-License-Identifier = "OFL-1.1"
 
 Keep `NOTICE` short. Under section 4(d) of the Apache License every redistributor must carry its contents, so it holds only the copyright line, the trademark pointer and third-party attributions; no licence boilerplate.
 
-app-icons: the code is Apache-2.0, but the app icons and the goose mark are brand art and stay unlicensed (see TRADEMARKS.md). Prefer shipping placeholder icons in the public package. If the brand files ship:
+app-icons: the code is Apache-2.0, but the app icons and the Goose Flock logo are brand art and stay unlicensed (see TRADEMARKS.md). Prefer shipping placeholder icons in the public package. If the brand files ship:
 - keep the app-icons block of `package/NOTICE` and fill its `<path>`;
 - set `package.json` to `"license": "SEE LICENSE IN NOTICE"` (or an SPDX expression such as `"Apache-2.0 AND LicenseRef-Goose-Brand"`), never plain `"Apache-2.0"`;
 - say in the package README that the icon files are not under Apache-2.0.
@@ -78,7 +78,7 @@ app-icons: the code is Apache-2.0, but the app icons and the goose mark are bran
   - The file holds no Open Food Facts images (those are CC BY-SA, not ODbL).
 - USDA FoodData Central rows: public domain, published as CC0-1.0, in a separate file (`starter-usda.json`, `generic.json`), with the citation FoodData Central asks for: "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, <year>. fdc.nal.usda.gov." No value, name or portion that comes from Open Food Facts belongs in these files; such rows go in the ODbL file.
 - Fonts (Archivo, Noto Sans): SIL OFL 1.1, with their `OFL.txt` next to the font files. The OFL requires the copyright notice and licence with every copy, including the APK: ship `OFL.txt` in the app assets or show it on the in-app licences screen. Subsetting is fine only for fonts that declare no Reserved Font Name; Archivo declares none, check Noto Sans's `OFL.txt` before subsetting it.
-- Documentation (`README.md` and Markdown under `docs/`, not source comments): CC BY 4.0, except the names, the goose mark, wordmarks, app icons, splash art and screenshots showing them.
+- Documentation (`README.md` and Markdown under `docs/`, not source comments): CC BY 4.0, except the names, the Goose Flock logo, app icons, splash art and screenshots showing them.
 
 ## Source texts
 
