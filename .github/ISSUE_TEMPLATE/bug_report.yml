@@ -1,0 +1,58 @@
+name: Bug report
+description: Something does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search the open issues first.
+        Security problems: do not use this form, see [SECURITY.md](https://github.com/goose-flock/.github/blob/main/SECURITY.md).
+        Billing or account questions: email hello@gooseapps.eu instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you see, and what did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App or package version
+      description: In the app, see Settings or About. For a package, the version in package.json.
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Where did you get this build?
+      options:
+        - Official build from Goose Data SRL
+        - Built from source myself
+        - A fork or another distributor
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and OS version
+      placeholder: e.g. Pixel 8, Android 16
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove any personal data before you paste.
+  - type: markdown
+    attributes:
+      value: |
+        Self-built and forked builds: community support only.

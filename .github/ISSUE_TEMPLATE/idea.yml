@@ -1,0 +1,34 @@
+name: Idea
+description: Suggest a change or an improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Features may be declined: subtraction is the method. The apps stay small on purpose,
+        so ideas that remove friction or simplify are the most likely to be accepted.
+        Please open an idea before you write code for it.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your proposal
+      description: What would you change? Could something be removed instead of added?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I would like to open a pull request for this myself.

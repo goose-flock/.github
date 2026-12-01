@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Billing and account questions
+    url: https://github.com/goose-flock/.github/blob/main/SUPPORT.md
+    about: Subscriptions, payments, refunds and account access. Email hello@gooseapps.eu; issues are public.
+  - name: Report a security vulnerability
+    url: https://github.com/goose-flock/.github/blob/main/SECURITY.md
+    about: Please do not open a public issue. Follow the security policy to report privately.

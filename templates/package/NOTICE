@@ -1,0 +1,21 @@
+<PACKAGE NAME>
+Copyright 2026 Goose Data SRL
+
+Trademarks: see https://github.com/goose-flock/.github/blob/main/TRADEMARKS.md
+
+-------------------------------------------------------------------------------
+<MAINTAINER: ui-native only. Delete this block for every other package.>
+
+This package includes the Archivo font.
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+Archivo is licensed under the SIL Open Font License, Version 1.1, not under
+the Apache License. The licence text is in <path>/OFL.txt and at
+https://openfontlicense.org
+-------------------------------------------------------------------------------
+<MAINTAINER: app-icons only, and only if the icon files ship. Delete this block for
+every other package.>
+
+The app icons and the goose mark in <path> are not licensed under the Apache
+License. All rights in them are reserved by Goose Data SRL, except the
+permissions in TRADEMARKS.md.
+-------------------------------------------------------------------------------
