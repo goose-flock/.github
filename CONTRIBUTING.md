@@ -50,7 +50,7 @@ By contributing, you agree that your contribution is licensed under the licence 
 
 ## Names and icons
 
-The trademarks of Goose Data SRL include the names Repr, Runr, Nibbl, Recpy, Pantri, Goosie, Honk, Goose Flock, Goose Apps, the goose mark and the app icons. They are not covered by the code licences. For the full list, and if you publish a fork, see [TRADEMARKS.md](https://github.com/goose-flock/.github/blob/main/TRADEMARKS.md).
+The names and logos of Goose Data SRL (The Goose Flock, the app names, the Goose Flock logo and the app icons) are not covered by the code licences. For the full list, and if you publish a fork, see [TRADEMARKS.md](https://github.com/goose-flock/.github/blob/main/TRADEMARKS.md).
 
 ## Support
 
